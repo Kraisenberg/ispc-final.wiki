@@ -1,7 +1,16 @@
 # Diagramas
 
-## Diagrama de DER
+***
 
-## Diagrama de Clases
+## Diagrama ER
+![](https://github.com/Kraisenberg/ispc-final/blob/main/Diagramas/DiagramaERpng.png?raw=true)
 
-## Diagrama de Casos de uso
+***
+
+## Diagrama DER
+![](https://github.com/Kraisenberg/ispc-final/blob/main/Diagramas/diagrama%20Der.jpg?raw=true)
+
+***
+
+## Diagrama UML
+![](https://github.com/Kraisenberg/ispc-final/blob/main/Diagramas/DiagramaUMl.png?raw=true)
