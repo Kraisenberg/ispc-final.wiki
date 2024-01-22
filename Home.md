@@ -1,6 +1,6 @@
 # BlackUva - Vinoteca online 
 
-## Proyecto realizado por:
+## Integrantes
 * Matias Leonel Sacchi
 
 ## Sobre el Proyecto
