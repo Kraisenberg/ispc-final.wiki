@@ -2,48 +2,60 @@
 
 ## Sprint 1
 ### Planing
+Al comienzo de cada Sprint realizamos realizamos sesiones de planing para decidir entre todos que seria mas pioritario para el sprint. Usamos la herramienta de planITpoker.
 https://app.planitpoker.com/room/mxxTjGw4o6mdDrgP3oaHHhxA0dr6fTAd
 
 ### Daily
 Durante el sprint se realizaron reuniones diarias de lunes a viernes con 15 min de duración c/u, a las 15 hs. aprox. donde se comentaba brevemente los avances y/o percances diarios del proyecto.
 
 ### Review
+En el ultimo día del sprint realizamos una reunión mas extensa donde abordamos con mas profundidad lo avanzado en el sprint y de ser necesario realizamos cambios en el product backlog.
 
 ### Retrospective:
+Por ultimo realizamos el sprint retrospective para evaluar que mejorar como equipo Scrum
 https://ideaboardz.com/for/Sprint1/4511405
 
 ## Sprint 2
 ### Planing
+Al comienzo de cada Sprint realizamos realizamos sesiones de planing para decidir entre todos que seria mas pioritario para el sprint. Usamos la herramienta de planITpoker.
 https://app.planitpoker.com/room/Am2NmJojLIm1aLGAwAeGW2BAFp8gJvxS
 
 ### Daily
 Durante el sprint se realizaron reuniones diarias de lunes a viernes con 15 min de duración c/u, a las 15 hs. aprox. donde se comentaba brevemente los avances y/o percances diarios del proyecto.
 
 ### Review
+En el ultimo día del sprint realizamos una reunión mas extensa donde abordamos con mas profundidad lo avanzado en el sprint y de ser necesario realizamos cambios en el product backlog.
 
 ### Retrospective:
+Por ultimo realizamos el sprint retrospective para evaluar que mejorar como equipo Scrum
 https://ideaboardz.com/for/Sprint%202/4723225
 
 ## Sprint 3
 ### Planing
+Al comienzo de cada Sprint realizamos realizamos sesiones de planing para decidir entre todos que seria mas pioritario para el sprint. Usamos la herramienta de planITpoker.
 https://app.planitpoker.com/room/HgbJU0mfzQVl4pi7O6ywPVCKY6nObAFU
 
 ### Daily
 Durante el sprint se realizaron reuniones diarias de lunes a viernes con 15 min de duración c/u, a las 15 hs. aprox. donde se comentaba brevemente los avances y/o percances diarios del proyecto.
 
 ### Review
+En el ultimo día del sprint realizamos una reunión mas extensa donde abordamos con mas profundidad lo avanzado en el sprint y de ser necesario realizamos cambios en el product backlog.
 
 ### Retrospective:
+Por ultimo realizamos el sprint retrospective para evaluar que mejorar como equipo Scrum
 https://ideaboardz.com/for/Sprint%203/4723227
 
 ## Sprint 4
 ### Planing
+Al comienzo de cada Sprint realizamos realizamos sesiones de planing para decidir entre todos que seria mas pioritario para el sprint. Usamos la herramienta de planITpoker.
 https://app.planitpoker.com/room/nIUyl5krQX1tvMdfHjEGAqBPp4VgamfU
 
 ### Daily
 Durante el sprint se realizaron reuniones diarias de lunes a viernes con 15 min de duración c/u, a las 15 hs. aprox. donde se comentaba brevemente los avances y/o percances diarios del proyecto.
 
 ### Review
+En el ultimo día del sprint realizamos una reunión mas extensa donde abordamos con mas profundidad lo avanzado en el sprint y de ser necesario realizamos cambios en el product backlog.
 
 ### Retrospective:
+Por ultimo realizamos el sprint retrospective para evaluar que mejorar como equipo Scrum
 https://ideaboardz.com/for/Sprint%204/4723228
